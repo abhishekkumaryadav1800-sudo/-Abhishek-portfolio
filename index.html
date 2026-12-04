@@ -194,6 +194,113 @@ footer{padding:30px 15px;border-top:1px solid #ffffff12;text-align:center;color:
 @media(prefers-reduced-motion:reduce){
  *,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
+ /* AIRLINK PREVIEW */
+.airlink-preview {
+  height:260px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  overflow:hidden;
+  background:radial-gradient(circle,#183e36,#09110f 75%);
+}
+
+.airlink-glow {
+  position:absolute;
+  width:170px;
+  height:170px;
+  background:#37e6b0;
+  filter:blur(85px);
+  opacity:.2;
+}
+
+.airlink-phone {
+  width:145px;
+  height:225px;
+  padding:13px 10px;
+  border:3px solid #a8b9ad;
+  border-radius:22px;
+  background:#0b1512;
+  box-shadow:0 0 35px #39dca555;
+  position:relative;
+  z-index:2;
+}
+
+.airlink-notch {
+  width:40px;
+  height:5px;
+  background:#53635b;
+  border-radius:10px;
+  margin:-5px auto 13px;
+}
+
+.airlink-brand {
+  color:#65eac0;
+  text-align:center;
+  font-size:19px;
+  font-weight:800;
+  letter-spacing:3px;
+}
+
+.airlink-subtitle {
+  color:#8aa99c;
+  text-align:center;
+  font-size:7px;
+  margin-top:3px;
+}
+
+.airlink-radar {
+  width:85px;
+  height:85px;
+  border:1px solid #52e4b5;
+  border-radius:50%;
+  margin:16px auto 12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.airlink-radar:before {
+  content:"";
+  position:absolute;
+  width:58px;
+  height:58px;
+  border:1px solid #52e4b566;
+  border-radius:50%;
+}
+
+.airlink-radar span {
+  font-size:26px;
+  color:#65eac0;
+}
+
+.airlink-status {
+  color:#65eac0;
+  text-align:center;
+  font-size:8px;
+  margin-bottom:10px;
+}
+
+.airlink-device {
+  display:flex;
+  justify-content:space-between;
+  padding:7px;
+  background:#192923;
+  color:#e0fff2;
+  border-radius:6px;
+  font-size:8px;
+}
+
+.airlink-connect {
+  background:#65eac0;
+  color:#07140e;
+  text-align:center;
+  font-weight:bold;
+  font-size:8px;
+  padding:7px;
+  border-radius:6px;
+  margin-top:9px;
+}
 </style>
 </head>
 
